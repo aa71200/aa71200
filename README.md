@@ -16,6 +16,7 @@ WordPress & WooCommerce plugin developer helping agencies and plugin teams clear
 | **ACF Pro + Woo Hooks** | [`wp-acf-woo-offer-block`](https://github.com/aa71200/wp-acf-woo-offer-block) | `block.json` ACF Pro block, local JSON sync, HMAC-signed cart discount fees, HPOS compatible |
 | **Checkout & HPOS** | [`woo-pickup-point-checkout`](https://github.com/aa71200/woo-pickup-point-checkout) | Pickup-point selection across Classic & Block Checkout with HPOS support |
 | **B2B & Payment Flows** | [`woo-purchase-order-gateway`](https://github.com/aa71200/woo-purchase-order-gateway) | Offline purchase-order gateway for approved B2B accounts |
+| **Payment Reconciliation** | [`woo-payment-status-reconciliation`](https://github.com/aa71200/woo-payment-status-reconciliation) | Local XAMPP Case Study for a missed payment notification, HPOS recovery, and concurrent retry checks |
 | **Cart Integrity** | [`packchin-cart-integrity`](https://github.com/aa71200/packchin-cart-integrity) | Idempotent cart handling with replay and rollback fixtures |
 | **Async Events & Queues** | [`woo-order-notification-outbox`](https://github.com/aa71200/woo-order-notification-outbox) | Durable WooCommerce order outbox via Action Scheduler with bounded retries |
 | **Access & Purchase Rules** | [`dastresi-ban-case-study`](https://github.com/aa71200/dastresi-ban-case-study) | Commercial WordPress plugin case study for time-limited post-purchase access |
