@@ -1,25 +1,25 @@
 # Amirhossein · CodexaWP
 
-WordPress & WooCommerce plugin developer helping agencies and plugin teams clear scoped backend tickets, checkout bugs, and compatibility fixes asynchronously.
+**Independent WordPress & WooCommerce Plugin Developer**
 
-## How I Work With Agencies
+I work asynchronously with agencies and product teams on scoped plugin builds, audits, and bug fixes.
 
-- **Staging-first delivery:** Every fix is reproduced and verified on staging before touching production.
-- **Clean handoff:** Delivered as a focused GitHub PR or installable plugin patch with clear verification steps.
-- **Async & predictable:** Written updates, fast turnaround, NDA-ready, and zero page-builder bloat.
+## Engineering focus
 
-## Selected Repositories
+- **Core WordPress & admin apps** · Custom Post Types, Settings API, InnoDB tables and migrations, React admin UIs built with `@wordpress/scripts`, hardened REST endpoints, and signed webhooks.
+- **Elementor engineering** · Custom widgets, Dynamic Tags, display rules, and asset loading scoped to the rendered widget.
+- **Block Editor & Interactivity API** · Block API v3, dynamic rendering, `viewScriptModule`, server-hydrated stores, and Playwright editor and frontend testing.
+- **WooCommerce & HPOS** · Classic and Block Checkout, `Store API`/`ExtendSchema`, HPOS CRUD, and Action Scheduler outboxes. See the [cart replay and rollback fixture](https://github.com/aa71200/packchin-cart-integrity) and [local payment reconciliation case study](https://github.com/aa71200/woo-payment-status-reconciliation) for concurrency and recovery work.
 
-| Focus Area | Repository | Highlights |
-| --- | --- | --- |
-| **Block Checkout & HPOS** | [`woo-blocks-hpos-checkout-bridge`](https://github.com/aa71200/woo-blocks-hpos-checkout-bridge) | Dual-mode Classic & Block Checkout (Store API) B2B fields with strict HPOS CRUD, PHPUnit & WP-CLI |
-| **ACF Pro + Woo Hooks** | [`wp-acf-woo-offer-block`](https://github.com/aa71200/wp-acf-woo-offer-block) | `block.json` ACF Pro block, local JSON sync, HMAC-signed cart discount fees, HPOS compatible |
-| **Checkout & HPOS** | [`woo-pickup-point-checkout`](https://github.com/aa71200/woo-pickup-point-checkout) | Pickup-point selection across Classic & Block Checkout with HPOS support |
-| **B2B & Payment Flows** | [`woo-purchase-order-gateway`](https://github.com/aa71200/woo-purchase-order-gateway) | Offline purchase-order gateway for approved B2B accounts |
-| **Payment Reconciliation** | [`woo-payment-status-reconciliation`](https://github.com/aa71200/woo-payment-status-reconciliation) | Local XAMPP Case Study for a missed payment notification, HPOS recovery, and concurrent retry checks |
-| **Cart Integrity** | [`packchin-cart-integrity`](https://github.com/aa71200/packchin-cart-integrity) | Idempotent cart handling with replay and rollback fixtures |
-| **Async Events & Queues** | [`woo-order-notification-outbox`](https://github.com/aa71200/woo-order-notification-outbox) | Durable WooCommerce order outbox via Action Scheduler with bounded retries |
-| **Access & Purchase Rules** | [`dastresi-ban-case-study`](https://github.com/aa71200/dastresi-ban-case-study) | Commercial WordPress plugin case study for time-limited post-purchase access |
-| **REST API & CRM Sync** | [`wp-rest-crm-sync-bridge`](https://github.com/aa71200/wp-rest-crm-sync-bridge) | Signed inbound webhooks, schema-validated WP REST endpoints, and outbound CRM sync |
+## Selected projects
 
-*Looking for white-label help on a scoped WordPress or WooCommerce ticket? Reach out at [amirho3ein71200@gmail.com](mailto:amirho3ein71200@gmail.com).*
+| Repository | What it covers |
+| --- | --- |
+| [`wp-case-library-elementor`](https://github.com/aa71200/wp-case-library-elementor) | Structured case studies, a filterable Elementor widget, an Elementor Pro Dynamic Tag, and display rules. |
+| [`wp-rest-crm-sync-bridge`](https://github.com/aa71200/wp-rest-crm-sync-bridge) | Standalone WordPress plugin with a React admin console, signed webhooks, an event log, and outbound SSRF controls. |
+| [`wp-interactive-faq-blocks`](https://github.com/aa71200/wp-interactive-faq-blocks) | Native dynamic FAQ blocks with the Interactivity API, voting, and editor and frontend browser tests. |
+| [`woo-blocks-hpos-checkout-bridge`](https://github.com/aa71200/woo-blocks-hpos-checkout-bridge) | Shared checkout-field validation and HPOS order CRUD across Classic and Block Checkout. |
+| [`woo-order-notification-outbox`](https://github.com/aa71200/woo-order-notification-outbox) | Durable order events, bounded Action Scheduler retries, and advisory locking. |
+| [`dastresi-ban-case-study`](https://github.com/aa71200/dastresi-ban-case-study) | Commercial plugin case study covering purchase-based access, Elementor adapters, and storage migrations. |
+
+[Email](mailto:amirho3ein71200@gmail.com)
