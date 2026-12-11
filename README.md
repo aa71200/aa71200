@@ -23,8 +23,8 @@ I build reliable web interfaces, idempotent payment and webhook backends, third-
 
 - [woocommerce/woocommerce-gateway-stripe#6260](https://github.com/woocommerce/woocommerce-gateway-stripe/pull/6260) *(merged)* — Avoid syncing empty-cart checkout sessions and guard the classic JS resync path.
 - [woocommerce/action-scheduler#1450](https://github.com/woocommerce/action-scheduler/pull/1450) *(open)* — Keep retention cleanup working for actions without a last-attempt date.
-- [impress-org/givewp#8626](https://github.com/impress-org/givewp/pull/8626) *(open)* — Return HTTP `503` when Stripe webhook event retrieval fails so Stripe retries.
-- [woocommerce/woocommerce-gateway-payfast#566](https://github.com/woocommerce/woocommerce-gateway-payfast/pull/566) *(open)* — Return HTTP `503` when Payfast ITN validation cannot reach the server.
+- [impress-org/givewp#8626](https://github.com/impress-org/givewp/pull/8626) *(merged)* — Return HTTP `503` when Stripe webhook event retrieval fails so Stripe retries.
+- [woocommerce/woocommerce-gateway-payfast#566](https://github.com/woocommerce/woocommerce-gateway-payfast/pull/566) *(merged)* — Return HTTP `503` when Payfast ITN validation cannot reach the server.
 
 ## How I Can Help
 
